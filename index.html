@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1f2a37">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Widemp Notaris">
+<title>Widemp Notaris</title>
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon.svg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="gate"></div>
+<div id="shell" hidden>
+  <aside class="side" id="side">
+    <div class="brand"><span class="seal">W</span><div><b id="kantorNama">Widemp Notaris</b><small id="kantorSub">Asisten kantor</small></div></div>
+    <nav id="nav"></nav>
+    <div class="side-foot">
+      <button class="sync" id="syncBtn" type="button"><i></i><span id="syncText">Belum terhubung</span></button>
+      <button class="me" id="meBtn" type="button"></button>
+    </div>
+  </aside>
+  <div class="mainwrap">
+    <header class="topbar"><button class="hamb" id="hamb" type="button" aria-label="Menu">☰</button><h1 id="title"></h1><div id="topAct"></div></header>
+    <main id="view"></main>
+  </div>
+</div>
+<dialog class="sheet" id="sheet"></dialog>
+<div class="toast" id="toast" hidden></div>
+<script src="core.js"></script>
+<script src="templates.js"></script>
+<script src="vault.js"></script>
+<script src="sync.js"></script>
+<script src="docx.js"></script>
+<script src="ocr.js"></script>
+<script src="app.js"></script>
+<script src="views.js"></script>
+</body>
+</html>
